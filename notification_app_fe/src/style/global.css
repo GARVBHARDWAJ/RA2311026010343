@@ -1,0 +1,74 @@
+/* src/style/global.css
+   CampusHub — editorial dark theme with amber accents.
+   Fonts: DM Sans (body) + Space Mono (code/timestamps)
+*/
+
+:root {
+  /* Palette */
+  --clr-bg:        #0d0f14;
+  --clr-surface:   #13161e;
+  --clr-surface2:  #1b1f2b;
+  --clr-border:    #252a38;
+  --clr-border2:   #2e3447;
+
+  --clr-accent:    #f5a623;
+  --clr-accent2:   #e8912b;
+  --clr-accent-dim:#f5a62320;
+
+  --clr-placement: #34d399;  /* emerald */
+  --clr-result:    #60a5fa;  /* blue */
+  --clr-event:     #c084fc;  /* purple */
+
+  --clr-text-1:    #f0f2f7;
+  --clr-text-2:    #9aa3b8;
+  --clr-text-3:    #5c6378;
+
+  --clr-read-bg:   #0f1117;
+  --clr-unread-bg: #141720;
+
+  /* Typography */
+  --ff-body:  'DM Sans', sans-serif;
+  --ff-mono:  'Space Mono', monospace;
+
+  /* Radii & shadows */
+  --radius-sm:  6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --shadow-card: 0 2px 16px rgba(0,0,0,.45);
+  --shadow-glow: 0 0 24px rgba(245,166,35,.12);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--ff-body);
+  background: var(--clr-bg);
+  color: var(--clr-text-1);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--clr-surface); }
+::-webkit-scrollbar-thumb { background: var(--clr-border2); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: var(--clr-text-3); }
+
+/* Utility */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+}
